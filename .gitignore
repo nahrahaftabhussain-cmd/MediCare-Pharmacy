@@ -1,0 +1,9 @@
+.env
+*.sql
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+db.php
+test_db.php
+login.php
